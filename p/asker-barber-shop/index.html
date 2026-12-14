@@ -1,0 +1,176 @@
+<!doctype html>
+<!-- built by design-library/variant.mjs: form salong, variant lead-927525364. Contrast (WCAG): ink/bg 14.55; mute/bg 5.38; acc/bg 4.91 (fitted from #ad9961); ink/band 13.42; mute/band 4.96; acc/band 4.53 (fitted from #ad9961); btnText/acc 5.64; onDark/dark 14.63; muteOnDark/dark 7.91; accOnDark/dark 6; btnOnDark/accOnDark 6 -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Asker Barber Shop · Frisør i Asker</title>
+<meta name="description" content="Vi shaver med klassisk kniv eller moderne verktøy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* base form: salong (hair salon / barber). Light ground leads, one dark band carries the people. */
+:root{--bg:#eef0ea;--band:#e3e8de;--ink:#16201b;--mute:#59645c;--line:#cfd6cb;--acc:#75663d;--btn:#ffffff;--dark:#13201b;--on-dark:#eef0ea;--mute-dark:#a9b5ac;--acc-dark:#ad9961}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "Karla",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:400}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:10px;padding-bottom:6px;min-height:84px}
+.logo{width:120px;height:120px;object-fit:contain}
+.wordmark{font-size:30px;line-height:1;text-decoration:none}
+.phone{font-size:16px;font-weight:600;text-decoration:none;color:var(--acc);padding:10px 0;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+/* dark header band: for logos drawn in light lines (cream/gold) that vanish on the light ground; the logo file is never recoloured */
+header.dark{background:var(--dark);color:var(--on-dark)}
+header.dark .wrap{min-height:0;padding-top:8px;padding-bottom:8px}
+header.dark .logo{width:76px;height:76px}
+header.dark .wordmark{font-size:24px}
+header.dark .phone{color:var(--acc-dark)}
+header.dark a:focus-visible{outline-color:var(--on-dark)}
+
+.hero figure{height:300px;overflow:hidden;margin:0 -20px}
+.hero .txt{padding:18px 0 34px}
+.kicker{font-size:15px;color:var(--mute)}
+.hero h1{font-size:34px;line-height:1.08;margin:4px 0 10px}
+.hero .sub{font-size:16px;color:var(--mute);margin-bottom:18px;max-width:34em}
+.btn{display:block;text-align:center;text-decoration:none;font:600 16px/1 "Karla",sans-serif;padding:17px 26px;background:var(--acc);color:var(--btn);border-radius:2px}
+.tel{display:block;text-align:center;margin-top:2px;padding:10px 0;font-size:16px}
+
+.trust{background:var(--dark);color:var(--on-dark);padding:52px 0}
+.trust figure{aspect-ratio:4/3;overflow:hidden;margin:0 -20px 28px}
+.trust h2{font-size:38px;line-height:1.05;margin-bottom:14px}
+.trust p{max-width:36em}
+.trust .hl{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.trust b{font-weight:600;color:var(--acc-dark)}
+.trust q{quotes:"«" "»";font-family:"Playfair Display",serif;font-size:22px;line-height:1.3;display:block;margin-top:10px}
+.people{list-style:none;margin-top:22px;display:grid;gap:6px;color:var(--mute-dark)}
+.people li{border-top:1px solid rgba(255,255,255,.16);padding-top:8px}
+
+.services{padding:56px 0 20px}
+.services>.wrap>h2{font-size:38px;line-height:1.05}
+.services .lead{color:var(--mute);margin:8px 0 26px}
+.row{margin-bottom:38px}
+.row figure{aspect-ratio:4/3;overflow:hidden;margin:0 -20px 22px}
+.group{margin-bottom:22px}
+.group h3{font-size:26px;line-height:1.15;margin-bottom:6px}
+.group dl{display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--line)}
+.group dt,.group dd{padding:9px 0;border-bottom:1px solid var(--line)}
+.group dd{text-align:right;font-weight:500;white-space:nowrap}
+.def{font-size:15px;color:var(--mute);margin-top:4px}
+.services .book{margin:4px 0 36px}
+
+.also{background:var(--band);padding:40px 0}
+.also h2{font-size:28px;margin-bottom:8px}
+.also p{max-width:36em}
+
+.visit{padding:56px 0}
+.visit h2{font-size:38px;line-height:1.05;margin-bottom:20px}
+.facts{display:grid;margin-bottom:28px}
+.facts div{display:grid;grid-template-columns:110px 1fr;gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.facts .k{color:var(--mute);font-size:15px}
+.facts a{display:inline-block;padding:10px 0}
+
+footer{border-top:1px solid var(--line);padding:26px 0 38px;font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;gap:4px}
+
+@media(min-width:880px){
+ .wrap{padding:0 48px}
+ header .wrap{padding-top:18px;padding-bottom:10px;min-height:110px}
+ .logo{width:150px;height:150px}
+ header.dark .wrap{min-height:0;padding-top:12px;padding-bottom:12px}
+ header.dark .logo{width:104px;height:104px}
+ header.dark .wordmark{font-size:32px}
+ .wordmark{font-size:40px}
+ .hero .wrap{display:grid;grid-template-columns:1fr 460px;gap:72px;align-items:center;padding-bottom:64px}
+ .hero figure{order:2;margin:0;height:auto;aspect-ratio:4/5;width:460px}
+ .hero .txt{padding:0}
+ .hero h1{font-size:60px;line-height:1.02;margin:8px 0 18px}
+ .hero .sub{font-size:18px;margin-bottom:28px}
+ .btn{display:inline-block}
+ .tel{display:inline-block;margin:0 0 0 26px}
+ .trust .wrap{display:grid;grid-template-columns:540px 1fr;gap:64px;align-items:center}
+ .trust figure{margin:0}
+ .trust h2,.services>.wrap>h2,.visit h2{font-size:48px}
+ .row{display:grid;grid-template-columns:480px 1fr;gap:56px;align-items:start;margin-bottom:56px}
+ .row.flip{grid-template-columns:1fr 480px}
+ .row.flip figure{order:2}
+ .row figure{margin:0}
+ .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+ .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand"><img class="logo" src="img/logo.png" alt="Asker Barber Shop" width="119" height="137"></div>
+  <a class="phone" href="tel:+4740191850">401 91 850</a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  
+  <div class="txt">
+   
+   <h1 class="serif">Manners maketh man</h1>
+   <p class="sub">Vi shaver med klassisk kniv eller moderne verktøy.</p>
+   <a class="btn" data-cta href="tel:+4740191850">Ring og bestill time</a>
+   <a class="tel" href="tel:+4740191850">Ring 401 91 850</a>
+  </div>
+ </div>
+</section>
+
+
+
+<section class="services" aria-labelledby="h-services">
+ <div class="wrap">
+  <h2 id="h-services" class="serif">Tjenester</h2>
+  
+  
+  <div class="row">
+   
+   <div>
+    <div class="group">
+     <h3 class="serif">Hos oss</h3>
+     <dl><dt>HERRE HÅRKLIPP</dt><dd></dd><dt>SKJEGG TRIM / FORMING</dt><dd></dd><dt>SHAVE</dt><dd></dd><dt>BEHANDLING</dt><dd></dd><dt>Herreklipp</dt><dd></dd><dt>Skin - Fade og Skjeggtrim</dt><dd></dd></dl>
+    </div>
+    
+   </div>
+  </div>
+  
+  <div class="book"><a class="btn" href="tel:+4740191850">Ring og bestill time</a></div>
+ </div>
+</section>
+
+
+
+<section class="visit" id="besok" aria-labelledby="h-visit">
+ <div class="wrap">
+  <div>
+   <h2 id="h-visit" class="serif">Besøk salongen</h2>
+   <a class="btn" href="tel:+4740191850">Ring og bestill time</a>
+  </div>
+  <div class="facts">
+   <div><span class="k">Adresse</span><span>Bankveien 10B, 1383 Asker</span></div><div><span class="k">Åpningstider</span><span>Man-Lør: 09.00 : 18.00</span></div><div><span class="k">Telefon</span><span><a href="tel:+4740191850">401 91 850</a></span></div><div><span class="k">E-post</span><span><a href="mailto:post@askerbarbershop.no">post@askerbarbershop.no</a></span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>ASKER BARBER SHOP AS · org.nr 927 525 364</span>
+  
+ </div>
+</footer>
+</body>
+</html>

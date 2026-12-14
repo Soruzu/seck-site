@@ -1,0 +1,183 @@
+<!doctype html>
+<!-- built by design-library/variant.mjs: form ren, variant lead-991153268. Contrast (WCAG): ink/bg 16.41; mute/bg 6.22; acc/bg 5.18 (fitted from #fb5e2b); ink/band 14.68; mute/band 5.56; acc/band 4.64 (fitted from #fb5e2b); btnText/acc 5.18; onDark/dark 12.83; muteOnDark/dark 7.25; accOnDark/dark 4.51 (fitted from #fb5e2b); btnOnDark/accOnDark 4.51 -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tjenestecompagniet · Renhold i Fredrikstad</title>
+<meta name="description" content="Din pålitelige partner innen renhold og servicetjenester">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* base form: ren (cleaning). Airy and open: a white page, a wide panorama photo under the headline, the offer split
+   into equal columns (Privat / Bedrift, or one column when the firm serves one side), one deep-green band for the
+   repeat "Få pris". Soft 6px corners. Every text colour below is a fitted palette pair (see the contrast comment
+   variant.mjs writes at the top). */
+:root{--bg:#ffffff;--band:#edf4ef;--ink:#16221c;--mute:#56645d;--line:#d9e4dd;--acc:#cb3504;--btn:#ffffff;--dark:#123326;--on-dark:#f4f8f5;--mute-dark:#a9c2b5;--acc-dark:#fb6230;--btn-dark:#123326}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Manrope",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.h{font-family:"Manrope",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.ph{background:linear-gradient(100deg,var(--band) 0%,color-mix(in srgb,var(--band) 70%,var(--acc)) 60%,color-mix(in srgb,var(--bg) 60%,var(--band)) 100%)}
+.ph.soft{background:linear-gradient(180deg,var(--band) 0%,color-mix(in srgb,var(--band) 82%,var(--acc)) 100%)}
+
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:80px}
+.logo{height:50px;width:auto;max-width:200px;object-fit:contain}
+.wordmark{font-size:25px;line-height:1.05;text-decoration:none}
+.fict{font-size:14px;color:var(--mute);border:1px solid var(--line);padding:4px 10px;border-radius:6px;white-space:nowrap}
+
+.hero .txt{padding:14px 0 26px}
+.area{display:inline-block;font-size:15px;color:var(--mute);background:var(--band);padding:3px 10px;border-radius:6px}
+.hero h1{font-size:37px;line-height:1.1;margin:14px 0 12px}
+.hero .sub{color:var(--mute);max-width:32em;margin-bottom:18px}
+.offer{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:22px;font-weight:500}
+.offer li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:8px;vertical-align:2px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--acc);color:var(--btn);text-decoration:none;font-weight:700;font-size:17px;border-radius:6px}
+.tel{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:10px;border:1.5px solid var(--line);border-radius:6px;font-weight:700;text-decoration:none;color:var(--ink)}
+.pano,.pano.ph{height:190px;border-radius:6px;overflow:hidden}
+
+.services{padding:56px 0 16px}
+.services h2{font-size:31px;line-height:1.15}
+.services .lead{color:var(--mute);max-width:36em;margin-top:8px}
+.groups{display:grid;gap:30px;margin-top:26px}
+.group h3{font-size:22px;padding-bottom:10px;border-bottom:2px solid var(--acc)}
+.group ul{list-style:none}
+.group li{padding:14px 0;border-bottom:1px solid var(--line)}
+.group li b{font-weight:700;display:block}
+.group li span{color:var(--mute);font-size:16px}
+
+.again{background:var(--dark);color:var(--on-dark);margin:40px 0 0;padding:44px 0}
+.again p{font-family:"Manrope",sans-serif;font-weight:700;font-size:24px;line-height:1.25;margin-bottom:16px}
+.again .btn{background:var(--acc-dark);color:var(--btn-dark)}
+.again .tel{border-color:color-mix(in srgb,var(--on-dark) 35%,transparent);color:var(--on-dark)}
+
+.area-s{padding:56px 0}
+.area-s figure,.area-s .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;margin-bottom:26px}
+.area-s h2{font-size:31px;line-height:1.15;margin-bottom:10px}
+.area-s p{max-width:34em}
+.trust{list-style:none;margin-top:18px}
+.trust li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.trust .k{color:var(--mute);font-size:15px}
+.trust a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);font-size:15px}
+
+.contact{background:var(--band);padding:56px 0}
+.contact h2{font-size:31px;line-height:1.15;margin-bottom:16px}
+.facts div{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;min-height:56px;border-top:1px solid var(--line)}
+.facts .k{color:var(--mute);font-size:15px}
+.facts a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+
+footer{padding:24px 0 34px;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 18px}
+
+@media(min-width:880px){
+ .wrap{padding:0 48px}
+ header .wrap{min-height:100px}
+ .logo{height:62px;max-width:260px}
+ .wordmark{font-size:31px}
+ .hero .txt{display:grid;grid-template-columns:1.3fr 1fr;gap:24px 72px;align-items:end;padding:24px 0 40px}
+ .hero .lead-col{grid-column:1}
+ .hero .act-col{grid-column:2;padding-bottom:6px}
+ .hero h1{font-size:60px;line-height:1.04;margin:18px 0 0}
+ .hero .sub{font-size:19px}
+ .acts{display:flex;gap:12px}
+ .acts .btn,.acts .tel{flex:1;margin:0}
+ .pano,.pano.ph{height:340px}
+ .services{padding:96px 0 16px}
+ .services h2,.area-s h2,.contact h2{font-size:42px}
+ .groups{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px;margin-top:36px}
+ .again{padding:56px 0}
+ .again .wrap{display:flex;align-items:center;gap:14px}
+ .again p{margin:0 auto 0 0;font-size:30px}
+ .again .btn,.again .tel{display:inline-flex;margin:0;padding:0 30px}
+ .area-s{padding:96px 0}
+ .area-s .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+ .area-s figure,.area-s .ph{margin:0;order:2}
+ .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <span class="wordmark h" data-logo>Tjenestecompagniet</span>
+  
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="txt">
+   <div class="lead-col">
+    <p class="area">Renhold i Fredrikstad</p>
+    <h1 class="h">ERFARENT</h1>
+   </div>
+   <div class="act-col">
+    <p class="sub">Din pålitelige partner innen renhold og servicetjenester</p>
+    <ul class="offer" aria-label="Tilbud"></ul>
+    <div class="acts">
+     <a class="btn" data-cta href="mailto:dag@tjenestecompagniet.no?subject=Pris">Få pris</a>
+     <a class="tel" href="tel:+4792881164">Ring 928 81 164</a>
+    </div>
+   </div>
+  </div>
+  <div class="pano ph" data-photo-slot="hero" aria-hidden="true"></div>
+ </div>
+</section>
+
+<section class="services" aria-labelledby="h-services">
+ <div class="wrap">
+  <h2 id="h-services" class="h">Hva vi gjør</h2>
+  
+  <div class="groups">
+   <div class="group">
+    <h3 class="h">Tjenester</h3>
+    <ul><li><b>Renhold</b></li><li><b>Daglig renhold</b></li></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="again" aria-label="Få pris">
+ <div class="wrap">
+  
+  <a class="btn" href="mailto:dag@tjenestecompagniet.no?subject=Pris">Få pris på e-post</a>
+  <a class="tel" href="tel:+4792881164">Ring 928 81 164</a>
+ </div>
+</section>
+
+<section class="area-s" aria-labelledby="h-area">
+ <div class="wrap">
+  <div class="ph soft" data-photo-slot="work" aria-hidden="true"></div>
+  <div>
+   <h2 id="h-area" class="h">Her vasker vi</h2>
+   <p>Vi holder til i Fredrikstad og er stolte av å være et lokalt firma med ekte menneskelig service i bunn. Hos oss får du mer enn bare en tjeneste – du får folk du kan stole på.</p>
+   <ul class="trust"><li><span class="k">Org.nr.</span><span>991 153 268<br><a href="https://w2.brreg.no/enhet/sok/detalj.jsp?orgnr=991153268">Kilde: Brønnøysundregistrene</a></span></li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="kontakt" aria-labelledby="h-contact">
+ <div class="wrap">
+  <h2 id="h-contact" class="h">Kontakt</h2>
+  <div class="facts">
+   <div><span class="k">Telefon</span><a href="tel:+4792881164">928 81 164</a></div>
+   <div><span class="k">E-post</span><a href="mailto:dag@tjenestecompagniet.no">dag@tjenestecompagniet.no</a></div>
+   <div><span class="k">Adresse</span><span>Ulvedalen 20, 1672 Kråkerøy</span></div>
+   
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span>Tjenestecompagniet</span><span>TJENESTECOMPAGNIET AS · org.nr 991 153 268</span></div>
+</footer>
+</body>
+</html>

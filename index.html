@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seck Consulting · Nettsider for butikker og verksteder i Oslo</title>
+<meta name="description" content="Seck Consulting lager nettsider for butikker og verksteder i Oslo. Dere ser utkastet før dere betaler. 9 900 kr for oppsett, 790 kr i måneden for hosting og små endringer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f1efe8;--mute:#a7adb5;--line:#2a323d;--acc:#c6f05a;--bg:#0f141b;--btn:#c6f05a;--btnink:#0f141b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.dis{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.025em}
+.ser{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:400}
+
+header{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0 18px}
+.word{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:21px;letter-spacing:-.03em;text-decoration:none}
+.word span{color:var(--acc)}
+.mail{font-size:14px;text-underline-offset:4px}
+
+.hero{display:flex;flex-direction:column}
+.hero figure{order:2;aspect-ratio:4/3;overflow:hidden;margin:34px -22px 0}
+.hero img{filter:grayscale(1) contrast(1.1) brightness(.92);object-position:50% 22%}
+.hero h1{font-size:40px;line-height:1.02;margin:14px 0 12px}
+.hero h1 .ser{font-family:"Newsreader",serif;font-weight:400;letter-spacing:-.01em}
+.hero p{color:var(--mute);font-size:17px;margin-bottom:22px}
+.btn{display:block;width:100%;background:var(--btn);color:var(--btnink);text-align:center;text-decoration:none;padding:18px;font:500 16px/1 "Hanken Grotesk";border:0}
+.btn:hover{background:#fff}
+.btn:focus-visible,.mail:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+section{border-top:1px solid var(--line);padding:48px 0}
+h2{font-size:34px;line-height:1.05;margin-bottom:22px}
+
+.price .row{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.price .row:first-of-type{border-top:0}
+.price .amt{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:30px;letter-spacing:-.02em}
+.price .amt small{font-size:15px;font-weight:500;color:var(--mute);letter-spacing:0}
+.price .terms{margin-top:18px;font-size:18px}
+.price .terms .ser{color:var(--acc);font-size:21px}
+
+.how ol{list-style:none;display:grid;gap:0}
+.how li{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.how li:first-child{border-top:0}
+.how li b{font-family:"Newsreader",serif;font-style:italic;font-weight:400;font-size:20px;color:var(--acc)}
+
+.me p{font-size:18px;max-width:32em}
+.me p+p{margin-top:12px;color:var(--mute);font-size:16.5px}
+.me .name{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;color:var(--ink)}
+
+.end{padding:56px 0 48px}
+.end h2{font-size:40px}
+.end .mail{display:block;text-align:center;margin-top:16px}
+
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--mute)}
+
+@media(min-width:880px){
+ .wrap{padding:0 48px}
+ .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center;padding:12px 0 64px}
+ .hero figure{order:0}
+ .hero figure{margin:0;aspect-ratio:4/5;max-height:min(70vh,640px)}
+ .hero h1{font-size:64px;margin-top:0}
+ .btn{display:inline-block;width:auto;padding:18px 30px}
+ .split{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+ h2{font-size:44px}
+ .end{text-align:center}
+ .end .btn{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="word" href="/">Seck Consulting<span>.</span></a>
+ <a class="mail" href="mailto:post@seckconsulting.no">post@seckconsulting.no</a>
+</header>
+
+<div class="hero">
+ <figure><img src="img/amadou.jpg" alt="Carl Amadou Seck"></figure>
+ <div>
+  <h1 class="dis">Dere ser den nye nettsiden <span class="ser">før</span> dere betaler.</h1>
+  <p>Nettsider for butikker og verksteder i Oslo, laget for mobilen. Jeg bygger utkastet for hånd og sender det som en lenke.</p>
+  <a class="btn" href="mailto:post@seckconsulting.no?subject=Utkast%20til%20nettside&body=Bedriftens%20navn%3A%0ANettside%20i%20dag%3A%0A">Be om et utkast</a>
+ </div>
+</div>
+
+<section class="split">
+ <div class="how">
+  <h2 class="dis">Slik går det til</h2>
+  <ol>
+   <li><b>Først</b><span>Dere sender navnet på bedriften og nettsiden dere har i dag.</span></li>
+   <li><b>Så</b><span>Jeg lager et utkast med deres logo, deres tekst og deres fakta, og sender lenken.</span></li>
+   <li><b>Til slutt</b><span>Liker dere det, setter jeg det opp på domenet deres. Hvis ikke, sier dere nei takk.</span></li>
+  </ol>
+ </div>
+ <div class="price">
+  <h2 class="dis">Pris</h2>
+  <div class="row"><span>Oppsett på eget domene</span><span class="amt">9 900 kr</span></div>
+  <div class="row"><span>Drift og endringer<br><small style="color:var(--mute);font-size:14px">Hosting og inntil 2 små endringer i måneden, på e-post, levert innen 5 virkedager</small></span><span class="amt">790 kr <small>/ mnd</small></span></div>
+  <p class="terms"><span class="ser">Betales først når dere har godkjent utkastet.</span> Ikke mva. på prisene. Domenet står i deres navn. Månedsprisen kan sies opp med én måneds varsel, og dere får filene.</p>
+ </div>
+</section>
+
+<section class="me">
+ <p><span class="name">Carl Amadou Seck</span>, Seck Consulting, Oslo.</p>
+ <p>Hver side lages for den ene bedriften, ikke fra en ferdig mal, og jeg skriver ingenting dere ikke har sagt selv. Jeg ringer ikke uten at dere har bedt om det.</p>
+</section>
+
+<section class="end">
+ <h2 class="dis">Vil dere se et utkast?</h2>
+ <a class="btn" href="mailto:post@seckconsulting.no?subject=Utkast%20til%20nettside&body=Bedriftens%20navn%3A%0ANettside%20i%20dag%3A%0A">Be om et utkast</a>
+ <a class="mail" href="mailto:post@seckconsulting.no">post@seckconsulting.no</a>
+</section>
+
+<footer>Seck Consulting · org.nr. 925 429 562 · Oslo</footer>
+</div>
+</body>
+</html>

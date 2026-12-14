@@ -1,0 +1,195 @@
+<!doctype html>
+<!-- built by design-library/variant.mjs: form kraft, variant lead-920889565. Contrast (WCAG): ink/bg 17.16; mute/bg 6.96; acc/bg 17.16; ink/band 15.41; mute/band 6.25; acc/band 15.41; btnText/acc 17.16; onDark/dark 17.16; muteOnDark/dark 9.2; accOnDark/dark 7.5; btnOnDark/accOnDark 7.5 -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alarmer og Sikkerhet · Elektriker i Bergen</title>
+<meta name="description" content="Vi står klare til å hjelpe deg innenfor våre åpningstider. Kontakt oss for en trygg og enkel løsning!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* base form: kraft (electricians). Type-led: the first screen is a dark slab with the phone number as the biggest
+   object on it. Square corners, heavy grotesk, one signal colour (accOnDark) used only on the dark ground.
+   Every text colour below is a fitted palette pair (see the contrast comment variant.mjs writes at the top). */
+:root{--bg:#f6f5f0;--band:#ebe9e1;--ink:#121212;--mute:#55544e;--line:#d6d4ca;--acc:#121212;--btn:#f6f5f0;--dark:#121212;--on-dark:#f6f5f0;--mute-dark:#b8b6ab;--acc-dark:#b8a269;--btn-dark:#121212}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 "Archivo",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.h{font-family:"Archivo",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ph{background:linear-gradient(135deg,color-mix(in srgb,var(--dark) 78%,var(--acc-dark)) 0%,var(--dark) 55%,color-mix(in srgb,var(--dark) 88%,var(--on-dark)) 100%)}
+.ph.light{background:linear-gradient(160deg,var(--band) 0%,color-mix(in srgb,var(--band) 80%,var(--ink)) 100%)}
+
+/* dark first screen: header + hero share one slab */
+.slab{background:var(--dark);color:var(--on-dark)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:76px;padding-top:10px;padding-bottom:10px}
+header{border-bottom:1px solid color-mix(in srgb,var(--on-dark) 18%,transparent)}
+.logo{height:52px;width:auto;max-width:200px;object-fit:contain}
+.wordmark{font-size:26px;line-height:1;text-decoration:none;color:var(--on-dark)}
+.fict{font-size:14px;color:var(--mute-dark);border:1px solid color-mix(in srgb,var(--on-dark) 30%,transparent);padding:4px 8px;white-space:nowrap}
+.hero .txt{padding:22px 0 30px}
+.area{font-size:16px;color:var(--mute-dark)}
+.hero h1{font-size:38px;line-height:1.02;margin:6px 0 12px}
+.hero .sub{color:var(--mute-dark);max-width:34em;margin-bottom:20px}
+.call{display:flex;flex-direction:column;justify-content:center;min-height:76px;padding:10px 18px;background:var(--acc-dark);color:var(--btn-dark);text-decoration:none}
+.call small{font-size:15px;font-weight:500;line-height:1.2}
+.call b{font:800 30px/1.1 "Archivo",sans-serif;letter-spacing:-.01em}
+.quote{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:10px;border:2px solid var(--on-dark);color:var(--on-dark);text-decoration:none;font-weight:600}
+.does{list-style:none;display:flex;flex-wrap:wrap;gap:0 14px;margin-top:20px;font-size:15px;color:var(--mute-dark)}
+.does li+li::before{content:"/";margin-right:14px;opacity:.6}
+.cert{margin-top:18px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--on-dark) 18%,transparent);font-size:15px;color:var(--on-dark)}
+.cert::before{content:"";display:inline-block;width:10px;height:10px;background:var(--acc-dark);margin-right:10px}
+.cert a{color:var(--mute-dark);display:inline-flex;align-items:center;min-height:44px}
+.hero figure,.hero .ph{height:220px;margin:0 -20px}
+
+/* services: one heavy row per service, same treatment for every row */
+.services{padding:56px 0 8px}
+.services h2{font-size:34px;line-height:1.05;margin-bottom:8px}
+.services .lead{color:var(--mute);max-width:36em;margin-bottom:18px}
+.svc{list-style:none;border-top:3px solid var(--ink)}
+.svc li{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:24px;line-height:1.15}
+.svc p{color:var(--mute);max-width:38em}
+
+/* repeat CTA right after the services */
+.again{padding:28px 0 56px}
+.again p{font-size:20px;font-weight:600;margin-bottom:14px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--acc);color:var(--btn);text-decoration:none;font-weight:600;font-size:17px}
+.btn+.tel{margin-top:6px}
+.tel{display:flex;align-items:center;justify-content:center;min-height:48px;font-weight:600;color:var(--acc)}
+
+/* optional trust facts + work photo */
+.trust{background:var(--band);padding:52px 0}
+.trust h2{font-size:30px;line-height:1.1;margin-bottom:16px}
+.trust dl{display:grid;border-top:1px solid var(--line)}
+.trust dl div{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.trust dt{color:var(--mute);font-size:15px}
+.trust dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);font-size:15px}
+.trust figure,.trust .ph{aspect-ratio:3/2;margin:0 -20px 26px}
+
+.contact{padding:56px 0}
+.contact h2{font-size:34px;line-height:1.05;margin-bottom:18px}
+.facts{display:grid;border-top:3px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;min-height:56px;padding:6px 0;border-bottom:1px solid var(--line)}
+.facts .k{color:var(--mute);font-size:15px}
+.facts a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+footer{background:var(--dark);color:var(--mute-dark);font-size:15px;padding:26px 0 34px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer b{color:var(--on-dark)}
+
+@media(min-width:880px){
+ .wrap{padding:0 48px}
+ header .wrap{min-height:96px}
+ .logo{height:64px;max-width:260px}
+ .wordmark{font-size:34px}
+ .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:stretch}
+ .hero .txt{padding:56px 0 64px}
+ .hero h1{font-size:66px;line-height:.98;margin:10px 0 18px}
+ .hero .sub{font-size:19px;margin-bottom:28px}
+ .acts{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px;align-items:stretch}
+ .call{min-width:320px}
+ .quote{margin-top:0;padding:0 28px}
+ .hero figure,.hero .ph{height:auto;margin:0 -48px 0 0}
+ .services{padding:88px 0 8px}
+ .services .wrap,.trust .wrap{display:grid;grid-template-columns:340px 1fr;gap:64px}
+ .services h2,.contact h2{font-size:48px}
+ .svc li{grid-template-columns:300px 1fr;gap:24px;align-items:baseline;padding:22px 0}
+ .svc h3{font-size:28px}
+ .again .wrap{display:flex;align-items:center;gap:24px;justify-content:flex-end}
+ .again p{margin:0 auto 0 0}
+ .btn{display:inline-flex}
+ .tel{display:inline-flex;padding:0 12px}
+ .btn+.tel{margin:0}
+ .trust{padding:80px 0}
+ .trust figure,.trust .ph{margin:0;aspect-ratio:4/3}
+ .contact{padding:88px 0}
+ .contact .wrap{display:grid;grid-template-columns:340px 1fr;gap:64px}
+}
+</style>
+</head>
+<body>
+<div class="slab">
+<header>
+ <div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Alarmer og Sikkerhet" width="296" height="276">
+  
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="txt">
+   <p class="area">Elektriker i Bergen</p>
+   <h1 class="h">TRYGGHET &amp; TILLIT</h1>
+   <p class="sub">Vi står klare til å hjelpe deg innenfor våre åpningstider. Kontakt oss for en trygg og enkel løsning!</p>
+   <div class="acts">
+    <a class="call btn-call" data-cta href="tel:+4753006757"><small>Ring oss</small><b>53 00 67 57</b></a>
+    <a class="quote" href="mailto:post@alarmerogsikkerhet.no?subject=Tilbud">Få tilbud</a>
+   </div>
+   <ul class="does" aria-label="Tjenester"><li>Kamera</li><li>Alarm</li><li>Smarthjem</li></ul>
+   
+  </div>
+  <div class="ph" data-photo-slot="hero" aria-hidden="true"></div>
+ </div>
+</section>
+</div>
+
+<section class="services" aria-labelledby="h-services">
+ <div class="wrap">
+  <div>
+   <h2 id="h-services" class="h">Hva vi gjør</h2>
+   
+  </div>
+  <ul class="svc">
+   <li><h3 class="h">Kamera</h3></li><li><h3 class="h">Alarm</h3></li><li><h3 class="h">Smarthjem</h3></li>
+  </ul>
+ </div>
+</section>
+
+<section class="again" aria-label="Få tilbud">
+ <div class="wrap">
+  
+  <a class="btn" href="mailto:post@alarmerogsikkerhet.no?subject=Tilbud">Få tilbud på e-post</a>
+  <a class="tel" href="tel:+4753006757">Ring 53 00 67 57</a>
+ </div>
+</section>
+
+
+<section class="trust" aria-labelledby="h-trust">
+ <div class="wrap">
+  <div class="ph light" data-photo-slot="work" aria-hidden="true"></div>
+  <div>
+   <h2 id="h-trust" class="h">Om firmaet</h2>
+   <dl><div><dt>Org.nr.</dt><dd>920 889 565<br><a href="https://w2.brreg.no/enhet/sok/detalj.jsp?orgnr=920889565">Kilde: Brønnøysundregistrene</a></dd></div><div><dt>Etablert</dt><dd>2018</dd></div></dl>
+  </div>
+ </div>
+</section>
+
+
+<section class="contact" id="kontakt" aria-labelledby="h-contact">
+ <div class="wrap">
+  <h2 id="h-contact" class="h">Kontakt</h2>
+  <div class="facts">
+   <div><span class="k">Telefon</span><a href="tel:+4753006757">53 00 67 57</a></div>
+   <div><span class="k">E-post</span><a href="mailto:post@alarmerogsikkerhet.no">post@alarmerogsikkerhet.no</a></div>
+   <div><span class="k">Område</span><span>Bergen</span></div>
+   <div><span class="k">Adresse</span><span>Seksjon 8, Hardangervegen 72, 5224 Nesttun</span></div>
+   <div><span class="k">Åpningstider</span><span>Mandag–Fredag: 08:00–16:00</span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><b>Alarmer og Sikkerhet</b><span>ALARMER OG SIKKERHET AS · org.nr 920 889 565</span></div>
+</footer>
+</body>
+</html>
