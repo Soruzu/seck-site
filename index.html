@@ -3,120 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Seck Consulting · Nettsider for butikker og verksteder i Oslo</title>
-<meta name="description" content="Seck Consulting lager nettsider for butikker og verksteder i Oslo. Dere ser utkastet før dere betaler. 9 900 kr for oppsett, 790 kr i måneden for hosting og små endringer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#f1efe8;--mute:#a7adb5;--line:#2a323d;--acc:#c6f05a;--bg:#0f141b;--btn:#c6f05a;--btnink:#0f141b}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif}
-a{color:inherit}
-img{display:block;width:100%;height:100%;object-fit:cover}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.dis{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.025em}
-.ser{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:400}
-
-header{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0 18px}
-.word{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:21px;letter-spacing:-.03em;text-decoration:none}
-.word span{color:var(--acc)}
-.mail{font-size:14px;text-underline-offset:4px}
-
-.hero{display:flex;flex-direction:column}
-.hero figure{order:2;aspect-ratio:4/3;overflow:hidden;margin:34px -22px 0}
-.hero img{filter:grayscale(1) contrast(1.1) brightness(.92);object-position:50% 22%}
-.hero h1{font-size:40px;line-height:1.02;margin:14px 0 12px}
-.hero h1 .ser{font-family:"Newsreader",serif;font-weight:400;letter-spacing:-.01em}
-.hero p{color:var(--mute);font-size:17px;margin-bottom:22px}
-.btn{display:block;width:100%;background:var(--btn);color:var(--btnink);text-align:center;text-decoration:none;padding:18px;font:500 16px/1 "Hanken Grotesk";border:0}
-.btn:hover{background:#fff}
-.btn:focus-visible,.mail:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-
-section{border-top:1px solid var(--line);padding:48px 0}
-h2{font-size:34px;line-height:1.05;margin-bottom:22px}
-
-.price .row{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.price .row:first-of-type{border-top:0}
-.price .amt{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:30px;letter-spacing:-.02em}
-.price .amt small{font-size:15px;font-weight:500;color:var(--mute);letter-spacing:0}
-.price .terms{margin-top:18px;font-size:18px}
-.price .terms .ser{color:var(--acc);font-size:21px}
-
-.how ol{list-style:none;display:grid;gap:0}
-.how li{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
-.how li:first-child{border-top:0}
-.how li b{font-family:"Newsreader",serif;font-style:italic;font-weight:400;font-size:20px;color:var(--acc)}
-
-.me p{font-size:18px;max-width:32em}
-.me p+p{margin-top:12px;color:var(--mute);font-size:16.5px}
-.me .name{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;color:var(--ink)}
-
-.end{padding:56px 0 48px}
-.end h2{font-size:40px}
-.end .mail{display:block;text-align:center;margin-top:16px}
-
-footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--mute)}
-
-@media(min-width:880px){
- .wrap{padding:0 48px}
- .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center;padding:12px 0 64px}
- .hero figure{order:0}
- .hero figure{margin:0;aspect-ratio:4/5;max-height:min(70vh,640px)}
- .hero h1{font-size:64px;margin-top:0}
- .btn{display:inline-block;width:auto;padding:18px 30px}
- .split{display:grid;grid-template-columns:1fr 1fr;gap:64px}
- h2{font-size:44px}
- .end{text-align:center}
- .end .btn{margin-top:8px}
-}
-</style>
+<title>Seck Consulting · Jeg ser på nettsiden deres slik kundene gjør</title>
+<meta name="description" content="Carl Amadou Seck går gjennom nettsiden deres som en kunde og viser hvor det stopper opp. Første sjekk er gratis. Oslo.">
+<meta property="og:title" content="Jeg ser på nettsiden deres slik kundene gjør">
+<meta property="og:image" content="https://seckconsulting.no/img/kort.jpg">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f1f1f0">
+<link rel="preload" href="fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="s.css">
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
-<div class="wrap">
 <header>
- <a class="word" href="/">Seck Consulting<span>.</span></a>
- <a class="mail" href="mailto:post@seckconsulting.no">post@seckconsulting.no</a>
+  <a class="navn" href="#topp">Seck Consulting</a>
+  <a href="#pris">Pris</a>
+  <a href="mailto:post@seckconsulting.no">post@seckconsulting.no</a>
 </header>
 
-<div class="hero">
- <figure><img src="img/amadou.jpg" alt="Carl Amadou Seck"></figure>
- <div>
-  <h1 class="dis">Dere ser den nye nettsiden <span class="ser">før</span> dere betaler.</h1>
-  <p>Nettsider for butikker og verksteder i Oslo, laget for mobilen. Jeg bygger utkastet for hånd og sender det som en lenke.</p>
-  <a class="btn" href="mailto:post@seckconsulting.no?subject=Utkast%20til%20nettside&body=Bedriftens%20navn%3A%0ANettside%20i%20dag%3A%0A">Be om et utkast</a>
- </div>
-</div>
-
-<section class="split">
- <div class="how">
-  <h2 class="dis">Slik går det til</h2>
-  <ol>
-   <li><b>Først</b><span>Dere sender navnet på bedriften og nettsiden dere har i dag.</span></li>
-   <li><b>Så</b><span>Jeg lager et utkast med deres logo, deres tekst og deres fakta, og sender lenken.</span></li>
-   <li><b>Til slutt</b><span>Liker dere det, setter jeg det opp på domenet deres. Hvis ikke, sier dere nei takk.</span></li>
-  </ol>
- </div>
- <div class="price">
-  <h2 class="dis">Pris</h2>
-  <div class="row"><span>Oppsett på eget domene</span><span class="amt">9 900 kr</span></div>
-  <div class="row"><span>Drift og endringer<br><small style="color:var(--mute);font-size:14px">Hosting og inntil 2 små endringer i måneden, på e-post, levert innen 5 virkedager</small></span><span class="amt">790 kr <small>/ mnd</small></span></div>
-  <p class="terms"><span class="ser">Betales først når dere har godkjent utkastet.</span> Ikke mva. på prisene. Domenet står i deres navn. Månedsprisen kan sies opp med én måneds varsel, og dere får filene.</p>
- </div>
+<main id="topp">
+<section class="forside">
+  <p class="tittel" aria-hidden="true">SECK</p>
+  <picture class="foto m"><source media="(max-width:420px)" srcset="img/se-m-s.webp"><img src="img/se-m.webp" width="1365" height="1567" alt=""></picture>
+  <picture class="foto c"><source media="(max-width:420px)" srcset="img/se-c-s.webp"><img src="img/se-c.webp" width="1365" height="1567" alt="Carl Amadou Seck retter på brillene og ser rett i kameraet"></picture>
+  <div class="inn">
+    <h1>Jeg ser på nettsiden deres slik kundene gjør.</h1>
+    <p>Jeg hjelper butikker og verksteder i Oslo, og viser hvor det stopper opp.</p>
+    <a class="be" href="mailto:post@seckconsulting.no?subject=Gratis%20sjekk&amp;body=Hei!%0A%0ANettsiden%20v%C3%A5r%20er%3A%20">Få en gratis sjekk</a>
+  </div>
 </section>
 
-<section class="me">
- <p><span class="name">Carl Amadou Seck</span>, Seck Consulting, Oslo.</p>
- <p>Hver side lages for den ene bedriften, ikke fra en ferdig mal, og jeg skriver ingenting dere ikke har sagt selv. Jeg ringer ikke uten at dere har bedt om det.</p>
+<section class="sporsmal">
+  <h2>Det kunden lurer på</h2>
+  <dl>
+    <div><dt>Har dere åpent nå?</dt><dd>Jeg sjekker at åpningstidene er de samme som på Google.</dd></div>
+    <div><dt>Hva koster det?</dt><dd>Jeg sjekker hvor mange trykk det tar å finne prisen.</dd></div>
+    <div><dt>Kan jeg bestille her?</dt><dd>Jeg går til siste steg på mobilen, og stopper før noe blir bestilt.</dd></div>
+    <div><dt>Hvem er dere?</dt><dd>Jeg ser etter navn, bilde og adresse, ikke bare et skjema.</dd></div>
+  </dl>
 </section>
 
-<section class="end">
- <h2 class="dis">Vil dere se et utkast?</h2>
- <a class="btn" href="mailto:post@seckconsulting.no?subject=Utkast%20til%20nettside&body=Bedriftens%20navn%3A%0ANettside%20i%20dag%3A%0A">Be om et utkast</a>
- <a class="mail" href="mailto:post@seckconsulting.no">post@seckconsulting.no</a>
+<section class="sjekk">
+  <picture class="foto m"><source media="(max-width:420px)" srcset="img/ned-m-s.webp"><img src="img/ned-m.webp" width="1365" height="1495" alt="" loading="lazy"></picture>
+  <picture class="foto c"><source media="(max-width:420px)" srcset="img/ned-c-s.webp"><img src="img/ned-c.webp" width="1365" height="1495" alt="Carl Amadou Seck ser ned mot teksten" loading="lazy"></picture>
+  <div class="inn">
+    <h2>Sjekken er gratis.</h2>
+    <p>Send meg adressen til nettsiden. Dere får inntil tre funn tilbake, med skjermbilder.</p>
+    <p>Jeg ser bare på det alle andre kan se. Dere trenger ikke gi meg noen innlogging.</p>
+    <a class="be" href="mailto:post@seckconsulting.no?subject=Gratis%20sjekk&amp;body=Hei!%0A%0ANettsiden%20v%C3%A5r%20er%3A%20">Send nettsiden</a>
+  </div>
 </section>
 
-<footer>Seck Consulting · org.nr. 925 429 562 · Oslo</footer>
-</div>
+<section class="pris" id="pris">
+  <h2>Hvis dere vil ha hjelp videre</h2>
+  <dl>
+    <div><dt>Én ting rettet</dt><dd class="kr">2 900 kr</dd><dd>Engangsbeløp. Dere beholder nettsiden og leverandøren dere har.</dd></div>
+    <div><dt>Ny nettside</dt><dd class="kr">9 900 kr</dd><dd>Dere ser utkastet før dere betaler. Domenet står i deres navn.</dd></div>
+    <div><dt>Drift av den nye siden</dt><dd class="kr">790 kr i måneden</dd><dd>Sikkerhetsoppdateringer og inntil 30 minutter med endringer. Én måneds varsel hvis dere vil slutte.</dd></div>
+  </dl>
+  <p class="mva">Det kommer ingen mva. i tillegg.</p>
+</section>
+</main>
+
+<footer>
+  <a class="post" href="mailto:post@seckconsulting.no">post@<wbr>seckconsulting.no</a>
+  <p>Carl Amadou Seck, Oslo</p>
+  <p>Org.nr. 925 429 562</p>
+  <p>Foto: Ali Hamza</p>
+</footer>
+<script>
+(function(){
+  var r=matchMedia('(prefers-reduced-motion: reduce)').matches, d=document.documentElement, q=[].slice.call(document.querySelectorAll('.sporsmal dl>div'));
+  if(r||!('IntersectionObserver' in window)){d.className='';return}
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('skarp');o.unobserve(e.target)}})},{rootMargin:'0px 0px -22% 0px'});
+  q.forEach(function(e){o.observe(e)});
+})();
+</script>
 </body>
 </html>
